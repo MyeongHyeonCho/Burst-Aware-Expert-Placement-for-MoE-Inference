@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "trace_assignments": 4194304,
+  "split_requests": {
+    "cal": 192,
+    "val": 64,
+    "test": 256
+  },
+  "scenarios": 8,
+  "selected_mappings": 68,
+  "layer_placements": 1088,
+  "test_layer_windows": 696320,
+  "guard_failures_except_rr": 0,
+  "rr_guard_failures": 76,
+  "max_abs_dispatch_error_us": 3.552713678800501e-14,
+  "checks": [
+    "prompt and trace hashes",
+    "disjoint request splits and fixed source ranks",
+    "validation seed selection from recorded candidate scores",
+    "16 slots per rank",
+    "independent load-only baseline and calibration guard",
+    "top-8 assignment balance",
+    "local exclusion and bidirectional bytes",
+    "independent max-min flow replay",
+    "all 7 window channels",
+    "layer and summary metrics including nearest-rank p95"
+  ]
+}

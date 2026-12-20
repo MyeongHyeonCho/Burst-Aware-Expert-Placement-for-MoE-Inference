@@ -1,0 +1,149 @@
+{
+  "model": "allenai/OLMoE-1B-7B-0924",
+  "revision": "6d84c48581ece794365f2b8e9cfb043c68ade9c5",
+  "n_params": 6919161856,
+  "dtype": "bfloat16",
+  "decode": "greedy fixed length; EOS retained",
+  "attention": "sdpa",
+  "kv_cache": true,
+  "prompt_sha256": "4a35be7fd2b2aec9d5e29b76c239f06ac370b6746ee939c3e2ec94cc78f9b23e",
+  "steps": 64,
+  "prefill_tokens": 24,
+  "reference": {
+    "device": "cpu",
+    "backend": "AMD Ryzen 9 9900X 12-Core Processor",
+    "batch": 512,
+    "torch": "2.8.0+cpu",
+    "transformers": "4.55.4",
+    "trace_sha256": "de972010e83513fa38c621f5d4b15af3d4b4b844a040fc700664e90843d05457"
+  },
+  "current": {
+    "device": "cuda",
+    "backend": "NVIDIA GeForce RTX 5090",
+    "batch": 512,
+    "torch": "2.8.0+cu128",
+    "transformers": "4.55.4",
+    "trace_sha256": "64a57d3d45fe60bbf89b18822d2ac55e76bb32802ef5715d7c90053f0b2e7277"
+  },
+  "different_devices": true,
+  "different_batches": false,
+  "overall": {
+    "requests": 512,
+    "first_token_matches": 510,
+    "token_count": 32768,
+    "token_matches": 26693,
+    "exact_requests": 316,
+    "first_step": {
+      "router_count": 8192,
+      "ordered_matches": 6586,
+      "set_matches": 7715,
+      "overlap_count": 65013,
+      "mean_overlap": 7.9361572265625,
+      "overlap_fraction": 0.9920196533203125
+    },
+    "first_step_same_token": {
+      "router_count": 8160,
+      "ordered_matches": 6586,
+      "set_matches": 7713,
+      "overlap_count": 64832,
+      "mean_overlap": 7.9450980392156865,
+      "overlap_fraction": 0.9931372549019608
+    },
+    "same_prefix": {
+      "router_count": 402400,
+      "ordered_matches": 305855,
+      "set_matches": 373590,
+      "overlap_count": 3189790,
+      "mean_overlap": 7.92691351888668,
+      "overlap_fraction": 0.990864189860835
+    },
+    "all_steps": {
+      "router_count": 524288,
+      "ordered_matches": 314968,
+      "set_matches": 390614,
+      "overlap_count": 3634322,
+      "mean_overlap": 6.931919097900391,
+      "overlap_fraction": 0.8664898872375488
+    }
+  },
+  "by_domain": {
+    "code": {
+      "requests": 256,
+      "first_token_matches": 254,
+      "token_count": 16384,
+      "token_matches": 14654,
+      "exact_requests": 196,
+      "first_step": {
+        "router_count": 4096,
+        "ordered_matches": 3346,
+        "set_matches": 3840,
+        "overlap_count": 32467,
+        "mean_overlap": 7.926513671875,
+        "overlap_fraction": 0.990814208984375
+      },
+      "first_step_same_token": {
+        "router_count": 4064,
+        "ordered_matches": 3346,
+        "set_matches": 3838,
+        "overlap_count": 32286,
+        "mean_overlap": 7.944389763779528,
+        "overlap_fraction": 0.993048720472441
+      },
+      "same_prefix": {
+        "router_count": 224928,
+        "ordered_matches": 173415,
+        "set_matches": 208396,
+        "overlap_count": 1782470,
+        "mean_overlap": 7.92462476881491,
+        "overlap_fraction": 0.9905780961018638
+      },
+      "all_steps": {
+        "router_count": 262144,
+        "ordered_matches": 177330,
+        "set_matches": 215048,
+        "overlap_count": 1949671,
+        "mean_overlap": 7.437404632568359,
+        "overlap_fraction": 0.9296755790710449
+      }
+    },
+    "math": {
+      "requests": 256,
+      "first_token_matches": 256,
+      "token_count": 16384,
+      "token_matches": 12039,
+      "exact_requests": 120,
+      "first_step": {
+        "router_count": 4096,
+        "ordered_matches": 3240,
+        "set_matches": 3875,
+        "overlap_count": 32546,
+        "mean_overlap": 7.94580078125,
+        "overlap_fraction": 0.99322509765625
+      },
+      "first_step_same_token": {
+        "router_count": 4096,
+        "ordered_matches": 3240,
+        "set_matches": 3875,
+        "overlap_count": 32546,
+        "mean_overlap": 7.94580078125,
+        "overlap_fraction": 0.99322509765625
+      },
+      "same_prefix": {
+        "router_count": 177472,
+        "ordered_matches": 132440,
+        "set_matches": 165194,
+        "overlap_count": 1407320,
+        "mean_overlap": 7.929814280562567,
+        "overlap_fraction": 0.9912267850703209
+      },
+      "all_steps": {
+        "router_count": 262144,
+        "ordered_matches": 137638,
+        "set_matches": 175566,
+        "overlap_count": 1684651,
+        "mean_overlap": 6.426433563232422,
+        "overlap_fraction": 0.8033041954040527
+      }
+    }
+  }
+}
